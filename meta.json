@@ -9,6 +9,78 @@
       },
       "keywords": ["apple", "smart speaker", "siri", "homepod"]
     },
+    "apple-homepod": {
+      "name": "HomePod",
+      "category": "device",
+      "source": {
+        "set": "custom"
+      },
+      "keywords": ["apple", "smart speaker", "siri", "homepod"]
+    },
+    "nest-hub": {
+      "name": "Google Nest Hub",
+      "category": "device",
+      "source": {
+        "set": "custom"
+      },
+      "keywords": ["google", "nest", "smart display", "google home"]
+    },
+    "homeview": {
+      "name": "Apple HomeView",
+      "category": "device",
+      "source": {
+        "set": "custom"
+      },
+      "keywords": ["apple", "smart display", "smart home"]
+    },
+    "jbl-charge": {
+      "name": "JBL Charge",
+      "category": "device",
+      "source": {
+        "set": "custom"
+      },
+      "keywords": ["jbl", "charge", "portable speaker", "bluetooth"]
+    },
+    "echo-spot": {
+      "name": "Amazon Echo Spot",
+      "category": "device",
+      "source": {
+        "set": "custom"
+      },
+      "keywords": ["amazon", "echo", "spot", "alexa", "smart speaker"]
+    },
+    "echo-show-10": {
+      "name": "Amazon Echo Show 10",
+      "category": "device",
+      "source": {
+        "set": "custom"
+      },
+      "keywords": ["amazon", "echo", "show", "alexa", "smart display"]
+    },
+    "devialet-phantom": {
+      "name": "Devialet Phantom",
+      "category": "device",
+      "source": {
+        "set": "custom"
+      },
+      "keywords": ["devialet", "phantom", "speaker"]
+    },
+    "marshall-stanmore": {
+      "name": "Marshall Stanmore",
+      "category": "device",
+      "source": {
+        "set": "custom"
+      },
+      "keywords": ["marshall", "stanmore", "speaker", "bluetooth"]
+    },
+    "bose-soundlink-flex": {
+      "name": "Bose SoundLink Flex",
+      "category": "device",
+      "source": {
+        "set": "custom"
+      },
+      "keywords": ["bose", "soundlink", "flex", "portable speaker", "bluetooth"]
+    },
     "sonos": {
       "name": "Sonos",
       "category": "device",
