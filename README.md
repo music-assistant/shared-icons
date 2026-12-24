@@ -35,6 +35,7 @@ jsDelivr, e.g. `https://cdn.jsdelivr.net/gh/music-assistant/shared-icons@main/ic
 | `mac`          | Mac           | device   | apple, computer, macbook                            |
 | `apple-tv`     | Apple TV      | device   | apple, media box, set-top box, appletv              |
 | `google-nest`  | Google Nest   | device   | google, nest, smart speaker, google home, assistant |
+| `amazon-echo`  | Amazon Echo   | device   | amazon, echo, echo dot, alexa, smart speaker        |
 | `voice-pe`     | Voice PE      | device   | home assistant, voice, assist, preview edition      |
 | `wiim`         | WiiM          | device   | streamer, smart speaker, amp                        |
 | `speaker`      | Speaker       | player   | audio, hifi                                         |

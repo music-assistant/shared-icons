@@ -47,6 +47,14 @@
         "assistant"
       ]
     },
+    "amazon-echo": {
+      "name": "Amazon Echo",
+      "category": "device",
+      "source": {
+        "set": "custom"
+      },
+      "keywords": ["amazon", "echo", "echo dot", "alexa", "smart speaker"]
+    },
     "voice-pe": {
       "name": "Voice PE",
       "category": "device",
